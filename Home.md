@@ -1,4 +1,4 @@
-# Contexto
+Contexto
 > API de Gerenciamento de Ministério de Louvor foi criado com objetivo de criar um portfólio pessoal e aplicar os conhecimentos obtidos durante a Mentoria 2.0 com o Julio de Lima.
 A API foi desenvolvida usando IA através de requisitos funcionais e as etapas de testes foram desenvolvidas usando os conhecimentos adquiridos durante a mentoria.
 
@@ -7,7 +7,7 @@ A API foi desenvolvida usando IA através de requisitos funcionais e as etapas d
 
 
 
-# 🔗Documentação
+🔗Documentação
 
 📝 [Plano e Estratégia de Teste](https://github.com/davidcsouto/worship-manager/wiki/Plano-e-Estrat%C3%A9gia-de-Testes-Adaptada)
 
