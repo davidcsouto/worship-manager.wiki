@@ -66,6 +66,7 @@ Estimativa: 10h
 
 **4\. Missões de Teste Exploratório**
 
+[_Missão 1_](https://github.com/davidcsouto/worship-manager/wiki/Teste-Explorat%C3%B3rio-Baseado-em-Sess%C3%A3o#relat%C3%B3rio-de-sess%C3%A3o---miss%C3%A3o-1)
 *  *Explore* a funcionalidade do endpoint Membros  
    *Com* Heurística de Testes com foco em Abordagem Contrária e Testes como experimentos  
    *Para descobrir* se a API funciona da forma esperada e mantém a integridade dos dados
